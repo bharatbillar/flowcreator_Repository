@@ -30447,6 +30447,60 @@
         ]
     },
     {
+        "id": "3fe64e8c6a877072",
+        "type": "inject",
+        "z": "549aad7554f80f6a",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 100,
+        "y": 520,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "3a5b8ba0f9e47aed",
+        "type": "inject",
+        "z": "549aad7554f80f6a",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 400,
+        "y": 480,
+        "wires": [
+            []
+        ]
+    },
+    {
         "id": "6aa246ec5b8104be",
         "type": "inject",
         "z": "8606e2d20d5104f9",
